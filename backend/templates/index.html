@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+  body {
+    background: linear-gradient(135deg, #0a0015, #1a0033);
+    color: #e0d9ff;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 20px;
+  }
+
+  h1 {
+    color: #c084fc;
+  }
+
+  h2 {
+    color: #a855f7;
+  }
+
+  hr {
+    border-color: #4c1d95;
+  }
+
+  /* Cards / sections */
+  .card {
+    background: rgba(20, 0, 40, 0.7);
+    border: 1px solid #7c3aed;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px rgba(124, 58, 237, 0.2);
+  }
+
+  /* Logs box */
+  #logs {
+    background: black;
+    border: 1px solid #7c3aed;
+    border-radius: 10px;
+    padding: 10px;
+    height: 300px;
+    overflow-y: auto;
+    font-family: monospace;
+  }
+
+  /* Buttons */
+  button {
+    background: #7c3aed;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+
+  button:hover {
+    background: #a855f7;
+  }
+
+  input {
+    background: black;
+    border: 1px solid #7c3aed;
+    color: white;
+    padding: 5px;
+    border-radius: 6px;
+  }
+
+  /* Status colors */
+  .safe {
+    color: #22c55e;
+  }
+
+  .danger {
+    color: #ef4444;
+  }
+    </style>
+  <title>Cyber Defense Dashboard</title>
+</head>
+<body>
+
+<h1>🛡️ Cyber Defense System</h1>
+
+<div class="card">
+<h2>Status: <span id="status">🟢 NORMAL</span></h2>
+<h3>Attack Type: <span id="attackType">None</span></h3>
+</div>
+
+<hr>
+
+<div class="card">
+<input id="duration" type="number" value="10" />
+<button onclick="startAttack()">🔐 Start Brute Force</button>
+</div>
+
+<hr>
+
+<div>
+<h2>📜 Live Logs</h2>
+<div id="logs" style="height:300px; overflow:auto; border:1px solid black;"></div>
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
