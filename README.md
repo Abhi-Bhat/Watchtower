@@ -96,7 +96,3 @@ http://localhost:5000
 - Scalable and extensible design  
 
 ---
-
-## 📜 License
-
-This project is licensed under the MIT Licen
